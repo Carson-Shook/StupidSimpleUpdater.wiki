@@ -1,4 +1,4 @@
-StupidSimpleUpdater (or SSUP) is an msi-based updater that is relatively easy to integrate into your existing setup process, and has an update-checker system that works even with static sites. No PHP required!
+StupidSimpleUpdater (or SSUP) is an msi-based updater that is relatively easy to integrate into your existing setup process, and it has an update-checker system that works even with static sites. No PHP required!
 
 ## Quick Setup
 
