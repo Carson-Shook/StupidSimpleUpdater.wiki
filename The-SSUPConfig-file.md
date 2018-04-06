@@ -9,5 +9,16 @@ A typical SSUPConfig.xml file will look something like this:
       <Url>https://example.com/releases/SSUPUpdateManifest.xml</Url>
     </Config>
 
-## Understanding The <Config>
+## Understanding The Config
 
+Only one Config node should be present in a SSUPConfig file. CheckFrequency is the only optional node.
+
+### BuildType
+
+Value that **must start with an alpha** that represents an update bundle in the SSUPUpdateManifest. This value can be used to differentiate builds such as 32/64-bit, or between betas and release versions of your software.
+
+### Name
+
+### CheckFrequency (Optional)
+
+### Url
