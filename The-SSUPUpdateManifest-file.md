@@ -43,3 +43,5 @@ An update bundle is a node of a specific name that will be referenced by your SS
 `<PatchNotesUrl>` contains the fully qualified and escaped address of a Rich Text document (.rtf) containing the patch notes for this release. SSUP will attempt to escape the URL in the event that it cannot be correctly parsed. These patch notes may list only the changes in the latest release, or they may be cumulative, covering all releases. In the event that the patch notes cannot be downloaded, the updater will still be able to continue, but an error message will be shown in the patch notes text box. For more information on how patch notes should be formatted, please see the associated wiki page.
 
 ### DownloadUrl
+
+`<DownloadUrl>` contains the fully qualified and escaped address of your application's .msi installer. SSUP will attempt to escape the URL in the event that it cannot be correctly parsed. If this value is technically valid but the file it refers to cannot be located, then the user will see an error if they attempt to update.
