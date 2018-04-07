@@ -9,9 +9,9 @@ A typical SSUPConfig.xml file will look something like this:
       <Url>https://example.com/releases/SSUPUpdateManifest.xml</Url>
     </Config>
 
-## Understanding The Config
+## Config
 
-Only one `<Config>` node should be present in a SSUPConfig file. CheckFrequency is the only optional node.
+Only one `<Config>` node should be present in a SSUPConfig file. CheckFrequency is the only optional child node.
 
 ### BuildType
 
