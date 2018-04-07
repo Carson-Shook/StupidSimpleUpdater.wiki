@@ -40,6 +40,6 @@ An update bundle is a node of a specific name that will be referenced by your SS
 
 ### PatchNotesUrl
 
-
+`<PatchNotesUrl>` contains the fully qualified and escaped address of a Rich Text document (.rtf) containing the patch notes for this release. SSUP will attempt to escape the URL in the event that it cannot be correctly parsed. These patch notes may list only the changes in the latest release, or they may be cumulative, covering all releases. In the event that the patch notes cannot be downloaded, the updater will still be able to continue, but an error message will be shown in the patch notes text box. For more information on how patch notes should be formatted, please see the associated wiki page.
 
 ### DownloadUrl
