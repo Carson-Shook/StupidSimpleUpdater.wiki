@@ -36,6 +36,10 @@ An update bundle is a node of a specific name that will be referenced by your SS
 
 ### CurrentVersion
 
+`<CurrentVersion>` contains the fully qualified [File Version](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.fileversioninfo.fileversion?view=netframework-4.5.2) of this release of your application. This means that it must adhere to all of the rules associated with a Windows File Version. For more information on how to set up a valid File Version in your application, please see the associated wiki page.
+
 ### PatchNotesUrl
+
+
 
 ### DownloadUrl
