@@ -16,4 +16,26 @@ The SSUPUpdateManifest (or just Update Manifest) is an xml document that will li
       </X64>
     </Update>
 
-## Understanding The Update
+# Update
+
+Only one `<Update>` node should be present in an Update Manifest. It may contain one or many update bundles.
+
+## Update Bundles
+
+An update bundle is a node of a specific name that will be referenced by your SSUPConfig file in the `<BuildType>` node. A bundle can be used to differentiate between builds for specific platforms, or do allow for betas/nightly builds. An update bundle node must be named in accordance with standard xml element rules:
+
+* It _must_ start with an alpha character or an underscore
+* It _must not_ start with the letters "XML", "xml", or some variant thereof
+* It _must not_ contain spaces
+* It _may only_ contain alphas, numerics, hyphens, underscores, and periods
+* It _is_ case-sensitive
+
+### Name
+
+`<Name>` contains a friendly display name that the user will see in the updater. This can be changed with every update if you desire, as it is not actually tied to any important functionality. It does not need to share the same name as the one listed in the SSUPConfig.
+
+### CurrentVersion
+
+### PatchNotesUrl
+
+### DownloadUrl
