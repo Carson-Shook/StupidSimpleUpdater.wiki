@@ -2,7 +2,7 @@ StupidSimpleUpdater must be launched by your application in order to check for u
 
 ## Launch with -appinv
 
-When launching SSUP from your application, you should launch it with the following `-appinv` argument. This argument indicates that the updater was launched by an application as opposed to having been launched by a user.
+When launching SSUP from your application, you should launch it with the `-appinv` argument. This argument indicates that the updater was launched by an application as opposed to having been launched by a user.
 When launched by an application, the UpdateFrequency set in the [SSUPConfig](https://github.com/Carson-Shook/StupidSimpleUpdater/wiki/The-SSUPConfig-file) will be used to determine whether or not SSUP should check for a new version of your application. Generally you should always use this argument unless you need to handle the update schedule on your own.
 
 ## Examples
