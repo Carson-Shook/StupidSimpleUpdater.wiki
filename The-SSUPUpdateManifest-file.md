@@ -22,13 +22,15 @@ Only one `<Update>` node should be present in an Update Manifest. It may contain
 
 ## Update Bundles
 
-An update bundle is a node of a specific name that will be referenced by your SSUPConfig file in the `<BuildType>` node. A bundle can be used to differentiate between builds for specific platforms, or do allow for betas/nightly builds. An update bundle node must be named in accordance with standard xml element rules:
+An update bundle is a node of a specific name that will be referenced by your SSUPConfig file in the `<BuildType>` node. A bundle can be used to differentiate between builds for specific platforms, or to allow for betas/nightly builds. An update bundle node must be named in accordance with standard xml element rules:
 
 * It _must_ start with an alpha character or an underscore
 * It _must not_ start with the letters "XML", "xml", or some variant thereof
 * It _must not_ contain spaces
 * It _may only_ contain alphas, numerics, hyphens, underscores, and periods
 * It _is_ case-sensitive
+
+Each update bundle must contain all of the nodes listed below.
 
 ### Name
 
