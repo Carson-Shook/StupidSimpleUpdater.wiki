@@ -2,7 +2,11 @@ StupidSimpleUpdater (or SSUP) is an msi-based updater that is relatively easy to
 
 ## Quick Setup
 
-1. Link to SSUPConfig setup
-2. Link to SSUPUpdateManifest setup
-3. Link to Merge Module integration into WiX
-4. Link to info on executing SSUP from your application
+1. [Configure your SSUPConfig file](https://github.com/Carson-Shook/StupidSimpleUpdater/wiki/The-SSUPConfig-file)
+2. [Configure your SSUPUpdateManifest file and add it to your website](https://github.com/Carson-Shook/StupidSimpleUpdater/wiki/The-SSUPUpdateManifest-file)
+3. Add the merge module and SSUPConfig file to your application setup.
+4. [Set up your application to launch SSUP](https://github.com/Carson-Shook/StupidSimpleUpdater/wiki/Launching-SSUP-From-Your-Application)
+
+## Further Reading
+
+You can read more about StupidSimpleUpdater's process flow [here](https://github.com/Carson-Shook/StupidSimpleUpdater/wiki/SSUP-Process-Flow).
