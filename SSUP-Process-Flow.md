@@ -14,16 +14,16 @@ When StupidSimpleUpdater is launched, the following process takes place:
 
 5. From here, the user can perform one of the following actions:
 
-    A. Update
+    A. Update.
 
-    B. Postpone without checking "Skip this version"
+    B. Postpone without checking "Skip this version".
 
-    C. Check "Skip this version" and Postpone
+    C. Check "Skip this version" and Postpone.
 
-    D. Close the updater
+    D. Close the updater.
 
     B and D are functionally the same. C will skip the current version for as long as it is available. All three exit the updater.
 
-6. If the user chooses to update, then the application will attempt to download the MSI referenced in the Update Bundle's `<DownloadUrl>`
+6. If the user chooses to update, then the application will attempt to download the MSI referenced in the Update Bundle's `<DownloadUrl>`.
 
 7. If the MSI is downloaded successfully, then it will be launched and SSUP will close, allowing the MSI to be installed by Windows.
