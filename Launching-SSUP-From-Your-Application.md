@@ -7,6 +7,17 @@ When launched by an application, the UpdateFrequency set in the [SSUPConfig](htt
 
 ## Examples
 
+### C#
+
+    try
+    {
+        Process.Start(AppDomain.CurrentDomain.BaseDirectory + @"StupidSimpleUpdater.exe");
+    }
+    catch
+    {
+        // Do nothing here because the user should not be interrupted if you misconfigure the updater.
+    }
+
 ### C++
 
     void RunUpdater()
