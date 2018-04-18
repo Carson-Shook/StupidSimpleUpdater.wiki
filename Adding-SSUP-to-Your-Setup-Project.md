@@ -1,4 +1,4 @@
-In order to add StupidSimpleUpdater to your application, you will need to ensure that it is properly configured in your setup project. How you do this will vary based on what toolset you are using to create your installers. Below is an example using a [WiX 3 Setup](wixtoolset.org/) project. If you have successfully added SSUP to a different setup system, please let me know by opening a new issue.
+In order to add StupidSimpleUpdater to your application, you will need to ensure that it is properly configured in your setup project. How you do this will vary based on what toolset you are using to create your installers. Below is an example using a [WiX 3 Setup](http://wixtoolset.org/) project. If you have successfully added SSUP to a different setup system, please let me know by opening a new issue.
 
 ### WiX
 
