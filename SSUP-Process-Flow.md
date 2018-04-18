@@ -1,10 +1,10 @@
 When StupidSimpleUpdater is launched, the following process takes place:
 
-1. SSUP will attempt to read [`SSUPConfig.xml`](https://github.com/Carson-Shook/StupidSimpleUpdater/wiki/The-SSUPConfig-file).
+1. SSUP will attempt to read [`SSUPConfig.xml`](The-SSUPConfig-file).
 
 2. The contents of the `<Name>` node are used to read `C:\ProgramData\StupidSimpleUpdater\[YourProgramName]\CheckInfo.xml` if it exists.
     
-    A. If [CheckInfo](https://github.com/Carson-Shook/StupidSimpleUpdater/wiki/The-SSUPUpdateManifest-file) does exist, then SSUP uses the contents of `<LastCheckDate>` to determine whether or not enough time has elapsed since the last check (based on the value of `<CheckFrequency>` in the config), and if not, then the updater will exit.
+    A. If [CheckInfo](The-SSUPUpdateManifest-file) does exist, then SSUP uses the contents of `<LastCheckDate>` to determine whether or not enough time has elapsed since the last check (based on the value of `<CheckFrequency>` in the config), and if not, then the updater will exit.
     
     B. If CheckInfo does not exist, then SSUP will always check if an update is available.
     
