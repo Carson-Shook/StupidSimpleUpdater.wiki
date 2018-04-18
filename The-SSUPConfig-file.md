@@ -15,7 +15,7 @@ Only one `<Config>` node should be present in a SSUPConfig file. CheckFrequency 
 
 ### BuildType
 
-`<BuildType>` contains a value that represents an update bundle in the SSUPUpdateManifest. This value can be used to differentiate builds such as 32/64-bit, or between betas and release versions of your software. It _must_ adhere to xml element name rules, meaning:
+`<BuildType>` contains a value that represents an update bundle in the [SSUPUpdateManifest](The-SSUPUpdateManifest-file). This value can be used to differentiate builds such as 32/64-bit, or between betas and release versions of your software. It _must_ adhere to xml element name rules, meaning:
 
 * It _must_ start with an alpha character or an underscore
 * It _must not_ start with the letters "XML", "xml", or some variant thereof
