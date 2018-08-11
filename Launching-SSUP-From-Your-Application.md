@@ -15,7 +15,8 @@ When launched by an application, the UpdateFrequency set in the [SSUPConfig](The
     }
     catch
     {
-        // Do nothing here because the user should not be interrupted if you misconfigure the updater.
+        // Do nothing here because the user should not be
+        // interrupted if you misconfigure the updater.
     }
 
 ### C++
